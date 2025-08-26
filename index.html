@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LaslesVPN</title>
+
+  <link rel="stylesheet" href="scss/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <!-- вставиш свій логотип svg -->
+        <img src="./assets/img/Logo.png" alt="LaslesVPN logo" />
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#help">Help</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="signin" href="#">Sign In</a>
+        <a class="btn btn-primary" href="#">Sign Up</a>
+      </div>
+
+      <button class="burger" id="burgerBtn" aria-label="Open menu">
+        <img src="./assets/img/Hamburger_icon.svg.png" alt="menu" />
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="about">
+      <div class="hero-left">
+        <h1 class="title">Want anything to be <br> easy with <span>LaslesVPN.</span></h1>
+        <p class="lead">Provide a network for all your needs with ease and fun using <strong>LaslesVPN</strong> — discover interesting features from us.</p>
+        <a class="btn btn-cta" href="#">Get Started</a>
+      </div>
+      <div class="hero-right">
+        <!-- вставити ілюстрацію -->
+        <img src="./assets/img/Illustration 1.png" alt="person using laptop" />
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats container">
+      <div class="stats-card">
+        <div class="stat">
+          <img src="./assets/img/user.png" alt="userimg">
+          <div class="90">
+            <span class="stat-num">90+</span><div class="stat-label">Users</div></div>
+          </div>
+        <div class="stat">
+          <img src="./assets/img/location.png" alt="userimg">
+          <div class="90">
+            <span class="stat-num">30+</span><div class="stat-label">Locations</div></div>
+          </div>
+        <div class="stat">
+          <img src="./assets/img/Server.png" alt="userimg">
+          <div class="90">
+            <span class="stat-num">50+</span><div class="stat-label">Servers</div></div>
+          </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features container" id="features">
+      <div class="features-grid">
+        <div class="feature-content">
+            <img src="./assets/img/Illustration 2.png" alt="feature-image">
+          <h2>We Provide Many Features You Can Use</h2>
+          <p class="muted">You can explore the features that we provide with fun and have their own functions each feature.</p>
+          <ul class="feature-list">
+            <div class="li1">
+              <img src="./assets/img/Group 1120.png" alt="1120">
+              <li>Powerfull online protection.</li>
+            </div>
+            <div class="li1">
+              <img src="./assets/img/Group 1120.png" alt="1120">
+              <li>Internet without borders.</li>
+            </div>
+            <div class="li1">
+              <img src="./assets/img/Group 1120.png" alt="1120">
+              <li>Supercharged VPN</li>
+            </div>
+            <div class="li1">
+              <img src="./assets/img/Group 1120.png" alt="1120">
+              <li>No specific time limits.</li>
+            </div>
+            
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="plans container" id="pricing">
+      <div class="section-head">
+        <h2>Choose Your Plan</h2>
+        <p class="muted">Let's choose the package that is best for you and explore it happily and cheerfully.</p>
+      </div>
+
+      <div class="plans-grid">
+        <article class="plan" data-plan="free">
+          <img src="./assets/img/Free.png" alt="Free Icon">
+          <h3>Free Plan</h3>
+          <ul class="plan-features">
+            <li>
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              Unlimited Bandwidth
+            </li>
+            <li>
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              Encrypted Connection
+            </li>
+            <li>
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              No Traffic Logs
+            </li>
+            <li>
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              Works on All Devices
+            </li>
+          </ul>
+          <div class="plan-footer">
+            <div class="price">Free</div>
+            <button class="btn btn-select">Select</button>
+          </div>
+        </article>
+        <article class="plan" data-plan="standard">
+          <img src="./assets/img/Standard.png" alt="Standard Icon">
+          <h3>Standard Plan</h3>
+          <ul class="plan-features">
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Unlimited Bandwitch</li>
+            </div>
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Encrypted Connection</li>
+            </div>
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Yes Traffic Logs</li>
+            </div>         
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Works on All Devices</li>
+            </div>
+          </ul>
+          <div class="plan-footer">
+            <div class="price">$9 / mo</div>
+            <button class="btn btn-select">Select</button>
+          </div>
+        </article>
+
+        <article class="plan plan--highlight" data-plan="premium">
+          <img src="./assets/img/Premium.png" alt="Premium Icon">
+          <h3>Premium Plan</h3>
+          <ul class="plan-features">
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Unlimited Bandwitch</li>
+            </div>
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Encrypted Connection</li>
+            </div>            
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Works on All Devices</li>
+            </div>            
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Works on All Devices</li>
+            </div>
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Connect Anyware</li>
+            </div>
+            <div class="li2">
+              <img src="./assets/img/Group 1226.png" alt="checked">
+              <li>Get New Features</li>
+            </div>
+          </ul>
+          <div class="plan-footer">
+            <div class="price">$12 / mo</div>
+            <button class="btn btn-select">Select</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SLIDER -->
+    <section class="trusted container" id="testimonials">
+      <h2 class="center">Trusted by Thousands of Happy Customer</h2>
+      <div class="container">
+        <div class="slider-wrapper">
+        <div class="slider" id="slider">
+            <div class="slide">
+            <div class="slider-content active-slide">
+                <div class="slide-person">
+                <div class="person">
+                    <img src="./assets/img/img/Ellipse 175.png" alt="avatar">
+                    <div class="information">
+                    <p class="ps name">Viezh Robert</p>
+                    <p class="ps city">Warsaw, Poland</p>
+                    </div>
+                </div>
+                <div class="rate">
+                    <div class="ps">4.5</div>
+                    <img src="./assets/img/img/Group 1161.png" alt="rate star">
+                </div>
+                </div>
+                <div class="feedback">
+                “Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”.
+                </div>
+            </div>
+            </div>
+            <div class="slide">
+            <div class="slider-content">
+                <div class="slide-person">
+                <div class="person">
+                    <img src="./assets/img/img/Ellipse 176.png" alt="avatar">
+                    <div class="information">
+                    <p class="ps name">Yessica Christy</p>
+                    <p class="ps city">Shanxi, China</p>
+                    </div>
+                </div>
+                <div class="rate">
+                    <div class="ps">4.5</div>
+                    <img src="./assets/img/img/Group 1161.png" alt="rate star">
+                </div>
+                </div>
+                <div class="feedback">
+                “I like it because I like to travel far and still can connect with high speed.”.
+                </div>
+            </div>
+            </div>
+            <div class="slide">
+            <div class="slider-content">
+                <div class="slide-person">
+                <div class="person">
+                    <img src="./assets/img/img/Ellipse 177.png" alt="avatar">
+                    <div class="information">
+                    <p class="ps name">Kim Young Jou</p>
+                    <p class="ps city">Seoul, South Korea</p>
+                    </div>
+                </div>
+                <div class="rate">
+                    <div class="ps">4.5</div>
+                    <img src="./assets/img/img/Group 1161.png" alt="rate star">
+                </div>
+                </div>
+                <div class="feedback">
+                “This is very unusual for my business that currently requires a virtual private network that has high security.”.
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="control-slider">
+            <div class="points" id="points">
+                <div class="point active-point"></div>
+                <div class="point"></div>
+                <div class="point"></div>
+            </div>
+
+            <div class="arrows">
+                <button class="arrow arrow-left" id="arrow-left"></button>
+                <button class="arrow arrow-right" id="arrow-right"></button>
+            </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
